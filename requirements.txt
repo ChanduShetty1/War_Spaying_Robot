@@ -1,0 +1,22 @@
+# Web app
+Flask>=3.0
+python-dotenv>=1.0
+requests>=2.31
+
+# Camera + detection (use the NON-headless OpenCV build: cv2.imshow needs it)
+opencv-python>=4.8
+numpy>=1.23
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.3        # person detection (YOLO26 / YOLO11 / YOLOv8)
+
+# Needed by the bundled YOLOv5 code (fire & weapon models)
+pandas
+PyYAML
+matplotlib
+seaborn
+scipy
+tqdm
+psutil
+Pillow
+packaging
